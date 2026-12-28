@@ -1,2 +1,3 @@
 - [terminal sexy](https://terminal.sexy)
 - [terminal trove](https://terminaltrove.com/explore/)
+- [lady bird](https://ladybird.org)
